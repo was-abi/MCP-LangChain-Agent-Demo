@@ -1,0 +1,14 @@
+[project]
+name = "mcpdemolangchain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp>=2.13.0.2",
+    "langchain-mcp-adapters>=0.1.11",
+    "langchain-openai>=1.0.1",
+    "langgraph>=1.0.1",
+    "mcp>=1.19.0",
+    "python-dotenv>=1.2.1",
+]

@@ -1,0 +1,6 @@
+langchain-openai
+python-dotenv
+langchain-mcp-adapters
+fastmcp
+mcp
+langgraph
